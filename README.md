@@ -18,14 +18,12 @@ ScrapeCreators API
 
 Installation
 1. Clone the repository
-git clone https://github.com/your-username/instagram-hashtag-api.git
+   https://github.com/Umar-Qadri-850/Instagram-Scrapper.git
 2. Install dependencies
 pip install fastapi uvicorn httpx
-Set your API key securely:
- Direct in code 
+Set your API key securely: 
 SCRAPE_API_KEY = "YOUR_API_KEY"
 ▶️ Run the Server
 uvicorn main:app
 Server will start at:
-
 http://127.0.0.1:8000/docs
